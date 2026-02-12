@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "https://hub.docker.com/repository/docker/ramkr15/jenkins-demo:latest"
+        DOCKER_IMAGE = "ramkr15/jenkins-demo:latest"
     }
 
     stages {
