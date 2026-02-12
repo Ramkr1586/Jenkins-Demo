@@ -2,11 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/Ramkr1586/Jenkins-Demo.git'
-            }
-        }
 
         stage('Build Docker Image') {
             steps {
